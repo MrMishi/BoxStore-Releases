@@ -75,15 +75,3 @@ Consulta el plan detallado de ingeniería, estado de tareas y requerimientos fut
 ## ⚖️ Aviso Legal
 BoxStore funciona exclusivamente como **Software de Control Interno Administrativo**. Los comprobantes y reportes generados son de uso interno y **no sustituyen la facturación fiscal** exigida por el SENIAT (incluye rótulo legal visible en recibos y reportes).
 
-## 🛠️ Stack Tecnológico
-* **Frontend:** React + TypeScript + Vite + Tailwind CSS + Lucide Icons + Motion
-* **Backend & Base de Datos:** Node.js / Express (`server.ts`), Serverless API (`api/`), Supabase (PostgreSQL + Auth + Realtime)
-* **Inteligencia Artificial:** `@google/genai` (Gemini Vision para análisis de facturas y búsqueda de imágenes)
-* **Monitoreo y Observabilidad:** Sentry (`@sentry/react`) con Session Replay y contexto por tienda
-* **Multiplataforma:** Capacitor (Android) & Electron (Windows)
-
-## ⚙️ Configuración y Variables de Entorno
-
-1. Copia `.env.example` como `.env`.
-2. Configura las variables obligatorias de Supabase, Gemini e incluye `VITE_SENTRY_DSN` para el monitoreo de errores en producción.
-3. El archivo `.npmrc` (`legacy-peer-deps=true`) asegura la compatibilidad de dependencias durante los builds en Vercel y pipelines de CI.
